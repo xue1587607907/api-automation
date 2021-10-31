@@ -1,0 +1,42 @@
+Request method:	POST
+Request URI:	http://api.lemonban.com/futureloan/member/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		X-Lemonban-Media-Type=lemonban.v2
+				Accept=*/*
+				Content-Type=application/json; charset=UTF-8
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "mobile_phone": "13301150563",
+    "pwd": "lemon12345678901"
+}
+HTTP/1.1 200 
+Server: nginx/1.4.2
+Date: Sun, 31 Oct 2021 11:15:01 GMT
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+
+{
+    "code": 0,
+    "msg": "OK",
+    "data": {
+        "id": 1237011405,
+        "leave_amount": 0.0,
+        "mobile_phone": "13301150563",
+        "reg_name": "",
+        "reg_time": "2021-10-31 19:14:58.0",
+        "type": 1,
+        "token_info": {
+            "token_type": "Bearer",
+            "expires_in": "2021-10-31 19:20:01",
+            "token": "eyJhbGciOiJIUzUxMiJ9.eyJtZW1iZXJfaWQiOjEyMzcwMTE0MDUsImV4cCI6MTYzNTY3OTIwMX0.3x2OqAb4lLNTctKcf9i8EVCrrEU7p_F5P5sut30mUBXAjNUOYcHPRXDJD6J9A6hzcj_rl-nsoTdSDVcvpy_tAQ"
+        }
+    },
+    "copyright": "Copyright 柠檬班 © 2017-2020 湖南省零檬信息技术有限公司 All Rights Reserved"
+}

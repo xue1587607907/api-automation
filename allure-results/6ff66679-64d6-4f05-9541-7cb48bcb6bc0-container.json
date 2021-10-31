@@ -1,0 +1,1 @@
+{"uuid":"6ff66679-64d6-4f05-9541-7cb48bcb6bc0","name":"测试套件","children":["4f2e3a11-f6b9-4a63-8398-904a439c7101"],"befores":[{"name":"before","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1635678551482,"stop":1635678552330}],"afters":[],"links":[],"start":1635678551424,"stop":1635678564091}
